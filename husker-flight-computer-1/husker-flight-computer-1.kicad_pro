@@ -438,7 +438,7 @@
         "uuid": "6d49186a-a165-47be-a43f-cceaaa6ea934"
       }
     ],
-    "used_designators": "#PWR1,C1,R1-2",
+    "used_designators": "#PWR1-5,C1-2,FB1,MCU_C3-9,R1-2,U1",
     "variants": []
   },
   "sheets": [
