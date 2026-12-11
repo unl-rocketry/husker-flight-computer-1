@@ -3785,7 +3785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "165ffd9d-95ed-4033-b7d5-7b02412e3689")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR021"
 			(at 191.77 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3845,7 +3845,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR05")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -3863,7 +3863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19040066-405c-4ae8-86c3-ffe1c0cdf45f")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 150.7333 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4114,7 +4114,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -4211,7 +4211,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e93ea9a-d27c-4fd0-8ce3-b94a8cdd0531")
-		(property "Reference" "MCU_C5"
+		(property "Reference" "MCU_C3"
 			(at 57.15 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4275,7 +4275,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C5")
+					(reference "MCU_C3")
 					(unit 1)
 				)
 			)
@@ -4293,7 +4293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41d56790-74f0-4ae4-bd5a-8e919c464e00")
-		(property "Reference" "MCU_C10"
+		(property "Reference" "MCU_C4"
 			(at 63.5 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4355,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C10")
+					(reference "MCU_C4")
 					(unit 1)
 				)
 			)
@@ -4373,7 +4373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "499d2cea-eebb-4bd8-bf43-36a75b6d58ab")
-		(property "Reference" "MCU_C3"
+		(property "Reference" "MCU_C7"
 			(at 90.17 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4437,7 +4437,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C3")
+					(reference "MCU_C7")
 					(unit 1)
 				)
 			)
@@ -4455,7 +4455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5983880e-2b87-44e0-9007-fb4877108eaf")
-		(property "Reference" "MCU_C8"
+		(property "Reference" "MCU_C12"
 			(at 186.69 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4519,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C8")
+					(reference "MCU_C12")
 					(unit 1)
 				)
 			)
@@ -4536,7 +4536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fe59b2c-843b-40e3-ba5d-a9588a33e93a")
-		(property "Reference" "MCU_C11"
+		(property "Reference" "MCU_C5"
 			(at 63.754 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4598,7 +4598,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C11")
+					(reference "MCU_C5")
 					(unit 1)
 				)
 			)
@@ -4616,7 +4616,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67c31ed0-58b7-471a-9988-1d221ca24294")
-		(property "Reference" "MCU_C6"
+		(property "Reference" "MCU_C1"
 			(at 40.64 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4680,7 +4680,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C6")
+					(reference "MCU_C1")
 					(unit 1)
 				)
 			)
@@ -4698,7 +4698,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b746e6f-8833-4827-9330-7f642ff512f7")
-		(property "Reference" "MCU_C0"
+		(property "Reference" "MCU_C11"
 			(at 135.89 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4762,7 +4762,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C0")
+					(reference "MCU_C11")
 					(unit 1)
 				)
 			)
@@ -4780,7 +4780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73235177-7c92-4cc0-ba8d-863c6fb32603")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR016"
 			(at 54.61 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4840,7 +4840,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR023")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -4858,7 +4858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e864d3b-d78a-47f2-9205-c61a4f081876")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR019"
 			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4918,7 +4918,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR04")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -4936,7 +4936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8635bcc3-70cd-4b91-b3e4-68e12c1e9680")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR018"
 			(at 101.6 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4996,7 +4996,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR02")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -5013,7 +5013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bfd21d0-f6b5-453a-b8e0-2d662f9b87e2")
-		(property "Reference" "MCU_C12"
+		(property "Reference" "MCU_C2"
 			(at 45.466 58.166 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5075,7 +5075,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C12")
+					(reference "MCU_C2")
 					(unit 1)
 				)
 			)
@@ -5093,7 +5093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac0c6b2d-2fe6-4f34-a482-8558a68cecef")
-		(property "Reference" "MCU_C7"
+		(property "Reference" "MCU_C9"
 			(at 118.11 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5157,7 +5157,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C7")
+					(reference "MCU_C9")
 					(unit 1)
 				)
 			)
@@ -5175,7 +5175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afddea44-5893-4ea6-9744-372270eaac81")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR020"
 			(at 149.86 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5235,7 +5235,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR03")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5253,7 +5253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5269794-b8b9-43b6-aee6-8729320ad97d")
-		(property "Reference" "MCU_C4"
+		(property "Reference" "MCU_C6"
 			(at 73.66 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5317,7 +5317,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C4")
+					(reference "MCU_C6")
 					(unit 1)
 				)
 			)
@@ -5335,7 +5335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be62cda3-5215-4edb-8618-b078144a94fb")
-		(property "Reference" "MCU_C9"
+		(property "Reference" "MCU_C13"
 			(at 203.2 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5399,7 +5399,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C9")
+					(reference "MCU_C13")
 					(unit 1)
 				)
 			)
@@ -5417,7 +5417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be7f021b-5b9b-4c7f-aab2-bd331c2e56ec")
-		(property "Reference" "MCU_C1"
+		(property "Reference" "MCU_C10"
 			(at 120.65 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5481,7 +5481,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C1")
+					(reference "MCU_C10")
 					(unit 1)
 				)
 			)
@@ -5499,7 +5499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5e97981-8b03-44ef-b46c-c9d22d57a8b1")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR015"
 			(at 40.64 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5559,7 +5559,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR024")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -5577,7 +5577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c66eb9bc-9078-4d5b-90d3-746341588efb")
-		(property "Reference" "MCU_C2"
+		(property "Reference" "MCU_C8"
 			(at 105.41 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5641,7 +5641,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "MCU_C2")
+					(reference "MCU_C8")
 					(unit 1)
 				)
 			)
@@ -5769,7 +5769,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7179aca-c2c1-46ef-b0ce-9d1d9ca9eb0f")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR017"
 			(at 82.55 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5829,7 +5829,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/b800b26e-57ac-4b6d-b6c0-5db45e62c847"
-					(reference "#PWR025")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)

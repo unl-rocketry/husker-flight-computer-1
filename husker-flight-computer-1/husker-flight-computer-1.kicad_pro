@@ -677,7 +677,7 @@
         "uuid": "6d49186a-a165-47be-a43f-cceaaa6ea934"
       }
     ],
-    "used_designators": "#PWR1-15,#PWR22-25,C1-5,D1-2,J1,L1-2,MCU_C12,P1,POW_Caux1,POW_Cin1-3,POW_R3-4,POW_Rfbt1,Q1,R1-3,SW1,U1-2,Y1-2",
+    "used_designators": "#FLG1,#PWR1-52,C1-5,D1-2,FB1,J1,L1-2,MCU_C1-13,MCU_R1,MCU_SW1,MCU_Y1,P1,POW_Caux1,POW_Cin1-3,POW_Cout1-4,POW_Coutx1,POW_D1,POW_L1-2,POW_R1-4,POW_Renable1,POW_Rfbb1-2,POW_Rfbt1-2,POW_Rpgood1,POW_Rpull1,POW_SMBJ24A1,POW_SQJ457EP1,POW_ScrewTerminal1,POW_StatLED1-2,POW_TPS1,POW_TPS2116DRL1,POW_TPS62A1,POW_USB_C_Receptacle_USB2.0_16P1,POW__R1,Q1,R1-3,RAD_C1-16,RAD_D1,RAD_FB1-3,RAD_J1,RAD_L1-7,RAD_Q1,RAD_R1-11,RAD_U1,SW1,U1-3,Y1-2",
     "variants": []
   },
   "sheets": [

@@ -314,7 +314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2398a142-9b25-48d3-b754-6ba1d0d09f44")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR022"
 			(at 101.6 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -374,7 +374,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/2b571d87-7012-4006-b9e5-f67362e7b4a1"
-					(reference "#PWR01")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -392,7 +392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5a93d2a-3046-459b-9d53-a00a359fd17a")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 104.14 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -456,7 +456,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/2b571d87-7012-4006-b9e5-f67362e7b4a1"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)

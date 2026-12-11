@@ -980,7 +980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e8c5f7e-6586-454b-a9a4-83922be62a01")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 119.38 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1044,7 +1044,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -1062,7 +1062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1762fcf5-1910-49fd-976d-dcdc00867e3a")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 151.13 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1144,7 +1144,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -1162,7 +1162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "181634ca-e9bc-4f3f-a29f-3204e400744e")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR049"
 			(at 124.46 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1222,7 +1222,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "#PWR05")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -1240,7 +1240,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20e537cb-e45d-4567-bba0-2347c42546b7")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR048"
 			(at 123.19 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1300,7 +1300,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "#PWR06")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -1398,7 +1398,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abfe7c2f-d0e3-49b1-bb07-dd9afaee0fcf")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR051"
 			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1458,7 +1458,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "#PWR04")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -1476,7 +1476,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6127850-23c4-4f1d-968d-529fdd54a1b2")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR052"
 			(at 139.7 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1536,7 +1536,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "#PWR02")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -1553,7 +1553,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9b01571-652d-4e71-8a6d-423be7ac5f76")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 126.746 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1617,7 +1617,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -1635,7 +1635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f17f17df-6a51-4ba3-bb28-4fdb161bd80d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR050"
 			(at 133.35 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1695,7 +1695,7 @@
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934/f4e3031b-3dfe-466e-b6c7-e8a51a7c3121"
-					(reference "#PWR03")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
