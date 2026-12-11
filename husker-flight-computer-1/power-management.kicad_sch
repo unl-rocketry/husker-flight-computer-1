@@ -4931,6 +4931,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 110.49) (xy 273.05 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d247bfcc-ea4c-46c5-a1e8-18e149cab11e")
+	)
+	(wire
+		(pts
 			(xy 151.13 115.57) (xy 129.54 115.57)
 		)
 		(stroke
@@ -5189,6 +5199,17 @@
 			(justify left)
 		)
 		(uuid "6a47dabf-88b5-4fc0-b3ca-b8d11b96caf4")
+	)
+	(hierarchical_label "+3.3V"
+		(shape output)
+		(at 273.05 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6aa7fd1d-97fe-4037-a6b5-7b5c9be01d0a")
 	)
 	(hierarchical_label "+5V_BATT"
 		(shape output)
