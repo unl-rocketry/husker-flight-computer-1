@@ -11,6 +11,76 @@
 		(company "Husker Rocketry")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 149.86 38.1) (xy 138.43 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29583ca2-ab81-404a-b23c-1875166881c8")
+	)
+	(wire
+		(pts
+			(xy 146.05 43.18) (xy 146.05 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36b51246-0255-4e5a-ac00-3a1ca17e316d")
+	)
+	(wire
+		(pts
+			(xy 147.32 40.64) (xy 138.43 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71b8f044-9539-4cb4-9b48-d9479f3e2241")
+	)
+	(wire
+		(pts
+			(xy 149.86 62.23) (xy 149.86 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2861964-09b8-4995-a7a5-149e7e0fcd39")
+	)
+	(wire
+		(pts
+			(xy 144.78 62.23) (xy 146.05 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3bb9c79-6d92-4caa-806d-a62edabcbf4d")
+	)
+	(wire
+		(pts
+			(xy 138.43 43.18) (xy 146.05 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9117eb8-a7d3-4049-aee7-d7cb16869e4b")
+	)
+	(wire
+		(pts
+			(xy 147.32 62.23) (xy 147.32 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0443699-bdcd-4b54-bcba-3cd7db50189d")
+	)
 	(sheet
 		(at 64.77 92.71)
 		(size 36.83 24.13)
@@ -58,8 +128,8 @@
 		)
 	)
 	(sheet
-		(at 151.13 31.75)
-		(size 36.83 24.13)
+		(at 160.02 25.4)
+		(size 29.21 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -74,7 +144,7 @@
 		)
 		(uuid "2b571d87-7012-4006-b9e5-f67362e7b4a1")
 		(property "Sheetname" "Pyro"
-			(at 151.13 31.0384 0)
+			(at 160.02 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85,7 +155,7 @@
 			)
 		)
 		(property "Sheetfile" "pyro.kicad_sch"
-			(at 151.13 56.4646 0)
+			(at 160.02 50.1146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104,7 +174,7 @@
 		)
 	)
 	(sheet
-		(at 194.31 31.75)
+		(at 194.31 25.4)
 		(size 36.83 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -120,7 +190,7 @@
 		)
 		(uuid "3e303351-2810-4744-8d3c-f251aa8458ae")
 		(property "Sheetname" "Radio Communications"
-			(at 194.31 31.0384 0)
+			(at 194.31 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -131,7 +201,7 @@
 			)
 		)
 		(property "Sheetfile" "radio-comms.kicad_sch"
-			(at 194.31 56.4646 0)
+			(at 194.31 50.1146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -196,7 +266,7 @@
 		)
 	)
 	(sheet
-		(at 107.95 31.75)
+		(at 101.6 26.67)
 		(size 36.83 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -212,7 +282,7 @@
 		)
 		(uuid "5ba2c177-511d-405f-b530-45335caa1119")
 		(property "Sheetname" "Power Management"
-			(at 107.95 31.0384 0)
+			(at 101.6 25.9584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -223,7 +293,7 @@
 			)
 		)
 		(property "Sheetfile" "power-management.kicad_sch"
-			(at 107.95 56.4646 0)
+			(at 101.6 51.3846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -231,6 +301,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "+5V_BATT" output
+			(at 138.43 33.02 0)
+			(uuid "5da5240b-d88f-404f-82c5-0482e1a70602")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V_USB" output
+			(at 138.43 35.56 0)
+			(uuid "9c81f195-a490-4107-87d4-51e1f36f8ba6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D+" bidirectional
+			(at 138.43 38.1 0)
+			(uuid "a8ab313c-66ee-471e-8b18-b55f828f726a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D-" bidirectional
+			(at 138.43 40.64 0)
+			(uuid "31551b8c-634e-4dc6-b9b6-2d7c2fd838e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" output
+			(at 138.43 43.18 0)
+			(uuid "195e5b80-00ec-4346-be3d-f118e69d6f34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -363,6 +483,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "D+" bidirectional
+			(at 149.86 62.23 90)
+			(uuid "4ffde96d-c32a-4118-bca1-4d1804fa3b59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D-" bidirectional
+			(at 147.32 62.23 90)
+			(uuid "7eddaae6-8564-4cfe-aac0-c0fbab3ce3c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" input
+			(at 144.78 62.23 90)
+			(uuid "942d0997-81bf-4b98-880a-04fd01bcb9e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

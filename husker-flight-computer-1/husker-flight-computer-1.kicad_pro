@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -674,7 +677,7 @@
         "uuid": "6d49186a-a165-47be-a43f-cceaaa6ea934"
       }
     ],
-    "used_designators": "#PWR1-15,C1-5,D1-2,J1,L1-2,P1,POW_Caux1,POW_Cin1-3,POW_R3-4,POW_Rfbt1,Q1,R1-3,U1-2",
+    "used_designators": "#PWR1-15,#PWR22-25,C1-5,D1-2,J1,L1-2,MCU_C12,P1,POW_Caux1,POW_Cin1-3,POW_R3-4,POW_Rfbt1,Q1,R1-3,SW1,U1-2,Y1-2",
     "variants": []
   },
   "sheets": [
