@@ -23,16 +23,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 43.18) (xy 146.05 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36b51246-0255-4e5a-ac00-3a1ca17e316d")
-	)
-	(wire
-		(pts
 			(xy 147.32 40.64) (xy 138.43 40.64)
 		)
 		(stroke
@@ -50,26 +40,6 @@
 			(type default)
 		)
 		(uuid "d2861964-09b8-4995-a7a5-149e7e0fcd39")
-	)
-	(wire
-		(pts
-			(xy 144.78 62.23) (xy 146.05 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3bb9c79-6d92-4caa-806d-a62edabcbf4d")
-	)
-	(wire
-		(pts
-			(xy 138.43 43.18) (xy 146.05 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9117eb8-a7d3-4049-aee7-d7cb16869e4b")
 	)
 	(wire
 		(pts
@@ -303,26 +273,6 @@
 				(justify left top)
 			)
 		)
-		(pin "+5V_BATT" output
-			(at 138.43 33.02 0)
-			(uuid "5da5240b-d88f-404f-82c5-0482e1a70602")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "+5V_USB" output
-			(at 138.43 35.56 0)
-			(uuid "9c81f195-a490-4107-87d4-51e1f36f8ba6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "D+" bidirectional
 			(at 138.43 38.1 0)
 			(uuid "a8ab313c-66ee-471e-8b18-b55f828f726a")
@@ -336,16 +286,6 @@
 		(pin "D-" bidirectional
 			(at 138.43 40.64 0)
 			(uuid "31551b8c-634e-4dc6-b9b6-2d7c2fd838e7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "+3.3V" output
-			(at 138.43 43.18 0)
-			(uuid "195e5b80-00ec-4346-be3d-f118e69d6f34")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -488,16 +428,6 @@
 		(pin "D-" bidirectional
 			(at 147.32 62.23 90)
 			(uuid "7eddaae6-8564-4cfe-aac0-c0fbab3ce3c0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "+3.3V" input
-			(at 144.78 62.23 90)
-			(uuid "942d0997-81bf-4b98-880a-04fd01bcb9e7")
 			(effects
 				(font
 					(size 1.27 1.27)
