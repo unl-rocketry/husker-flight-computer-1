@@ -481,6 +481,66 @@
 				(justify left top)
 			)
 		)
+		(pin "ACC_CS" input
+			(at 64.77 125.73 180)
+			(uuid "806dbb63-eb02-46a2-af20-22bb06cdba53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_MOSI" input
+			(at 64.77 128.27 180)
+			(uuid "39e78e69-7e74-486f-9acd-755472d5bf3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_SCL" input
+			(at 64.77 130.81 180)
+			(uuid "b8676b23-27ee-4603-84d0-c9cd26b93cc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_INT1" output
+			(at 101.6 125.73 0)
+			(uuid "eb761cf0-761c-4160-a328-5ef25d1085ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACC_INT2" output
+			(at 101.6 128.27 0)
+			(uuid "8300b25d-9588-4814-828a-bdfc29965b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACC_MISO" output
+			(at 101.6 130.81 0)
+			(uuid "69633af8-3948-4ab1-b057-250abbff5022")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "husker-flight-computer-1"
 				(path "/6d49186a-a165-47be-a43f-cceaaa6ea934"
