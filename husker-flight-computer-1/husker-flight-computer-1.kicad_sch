@@ -399,16 +399,6 @@
 				(justify left top)
 			)
 		)
-		(pin "BMP_INT" output
-			(at 101.6 66.04 0)
-			(uuid "c474d109-e32c-4b80-a6d8-957393d8c284")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "BMP_SCL" input
 			(at 101.6 69.85 0)
 			(uuid "835837de-0b48-4e18-b269-5fac4e5c8fda")
@@ -605,6 +595,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "MEM_CS" input
+			(at 194.31 95.25 180)
+			(uuid "c3012fa8-7352-47eb-95c7-9fe01a3d4112")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MEM_MOSI" input
+			(at 194.31 97.79 180)
+			(uuid "d6c0435e-adb2-4ea7-a3f4-c66a5a4c21ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MEM_SCK" input
+			(at 194.31 100.33 180)
+			(uuid "c2f6d059-e018-41a5-bd31-eda2cf44e487")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MEM_MISO" output
+			(at 231.14 95.25 0)
+			(uuid "5712db0e-e1e6-4c08-978f-a733a7bc6cc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
